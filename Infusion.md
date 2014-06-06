@@ -18,8 +18,8 @@ Aura Infusion
 
 There is only one way to create higher Tier Auras and that is to Infuse one Aura with another Aura in a Multiblock Structure. Unlike Infusion Crafting, there are only 3 Tiers of Combination Altar.
 
-Tier 1 Combination Altar [Filler] (Combines Tier 1 & 2 Auras)
+Tier 1 Combination Altar [Filler] Combines Tier 1 & 2 Auras
 
-Tier 2 Combination Altar [Filler] (Combines Tier 1, 2, 3 & 4 Auras)
+Tier 2 Combination Altar [Filler] Combines Tier 1, 2, 3 & 4 Auras
 
-Tier 3 Combination Altar [Filler] (Combines Tier 1, 2, 3, 4, 5, 6 & 7 Auras)
+Tier 3 Combination Altar [Filler] Combines Tier 1, 2, 3, 4, 5, 6 & 7 Auras
