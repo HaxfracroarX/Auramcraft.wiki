@@ -1,1 +1,1 @@
-The most advanced form of Aura collection, they also have alot of uses in Magika.
+The most advanced form of Aura collection, they also have alot of uses in [Magika] (Magika).
