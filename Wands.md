@@ -14,3 +14,4 @@ Wands (Ideas):
 * Archmage Wand: 1000au, 16 types, 
 * Reaper's Scythe: 3000au, 20 types, 
 * Wand of Universal Essence: 30,000au, 28 types (Made by killing 3 special bosses, getting trophies, build shrine, place trophies, sacrifice a lamb with a sacrificial blade, and some random number of MC days later, a supernova occurs over the shrine, and the WOUE drops from the sky.)
+HAX APPROVES :D
