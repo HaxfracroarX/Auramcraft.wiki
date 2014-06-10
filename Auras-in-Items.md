@@ -108,4 +108,108 @@ Crafting Table = 4 Auram
 
 Wheat = 4 Crop 2 Harvest 2 Life
 
-Ok. I'm taking a break.
+Farmland = 2 Harvest 1 Life 1 Earth
+
+Furnace/Lit Furnace = 2 Fire 2 Energy 1 Vacuum
+
+Sign = 3 Auram
+
+Wooden Door = 2 Auram 2 Tech
+
+Ladder = 2 Auram
+
+Rail = 2 Metal 2 Auram 2 Auram
+
+Lever = 2 Tech 1 Auram
+
+Stone Pressure Plate = 2 Earth 1 Auram 1 Tech
+
+Wooden Pressure Plate = 2 Energy 1 Auram 1 Tech
+
+Redstone Ore = 4 Tech 2 Earth 1 Auram
+
+Redstone Torch = 2 Tech 2 Auram
+
+Stone Button = 1 Earth 1 Auram 1 Tech
+
+Snow Layer = 2 Frost 1 Auram
+
+Ice = 3 Frost 2 Auram
+
+Snow Block = 6 Frost
+
+Cactus = 2 Death 2 Crop 1 Vacuum
+
+Clay = 2 Water 1 Earth
+
+Sugar Cane = 2 Water 2 Crop
+
+Jukebox = 3 Tech 2 Energy 2 Vacuum
+
+Fence = 2 Auram 2 Human
+
+Pumpkin = 3 Scare 2 Crop
+
+Netherrack = 2 Scare 1 Earth
+
+Soul Sand = 2 Scare 2 Spirit
+
+Glowstone = 4 Light 2 Holy 1 Magic
+
+Portal = 4 Magic 2 Vacum 2 Auram
+
+Jack 'o' Lantern = 4 Scare 2 Spirit
+
+Cake = 4 Holy 2 Harvest 2 Cloud 2 Life
+
+Repeater = 4 Tech 2 Earth 2 Knowledge
+
+Stained Glass = 1 Gem 1 Auram 1 Holy
+
+Trapdoor = 2 Auram 2 Tech
+
+Mushroom Block = 2 Scary 2 Greed
+
+Iron Bars = 3 Metal 2 Beast 2 Death
+
+Glass Pane = 3 Gem 2 Auram 2 Holy
+
+Melon Block = 2 Harvest 2 Crop 2 Life
+
+Vine = 2 Life 2 Auram
+
+Fence Gate = 2 Auram 2 Human 2 Tech
+
+Mycelium = 2 Scary 1 Greed 1 Magic
+
+Waterlily = 2 Life 1 Crop
+
+Nether Brick = 4 Fire 2 Scary 1 Magic
+
+Nether Brick Fence = 3 Fire 2 Scare 1 Magic
+
+Nether Warts = 2 Fire 2 Magic 1 Scare
+
+Enchanting Table = 6 Magic 6 Gem 4 Greed 4 Auram 4 Greed 4 Knowledge
+
+Brewing Stand = 3 Human 3 Magic
+
+Cauldron = 2 Metal 2 Magic 2 Human
+
+End Portal = 8 Scare 6 Vacuum 6 Magic 3 Light 3 Auram 3 Energy 2 Greed 2 Knowledge
+
+End Portal Frame = 2 Scare 2 Vacuum 2 Knowledge 2 Magic 1 Greed 1 Auram
+
+End Stone = 4 Earth 2 Scare 2 Magic
+
+Dragon Egg = 12 Magic 6 Scare 6 Vacuum 6 Greed
+
+Redstone Lamp = 8 Tech 6 Light
+
+Cocoa Plant = 4 Crop 2 Earth 2 Harvest
+
+Almost Finished with the blocks. I'm taking a break.
+
+
+
+
