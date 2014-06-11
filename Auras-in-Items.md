@@ -208,8 +208,144 @@ Redstone Lamp = 8 Tech 6 Light
 
 Cocoa Plant = 4 Crop 2 Earth 2 Harvest
 
-Almost Finished with the blocks. I'm taking a break.
+Emerald Ore = 4 Gem 4 Greed 2 Earth
 
+Ender Chest = 4 Magic 4 Vacuum 2 Auram
 
+Tripwire Hook = 2 Tech 2 Auram
 
+Tripwire = 1 Auram
 
+Emerald Block = 12 Gem 8 Greed 8 Holy
+
+Beacon = 3 Magic 3 Greed 3 Vacuum
+
+Flower Pot = 3 Life
+
+Wooden Button = 4 Tech 2 Auram
+
+Skull = 4 Scare 4 Death 2 Spirit
+
+Anvil = 12 Metal 8 Tool 8 Human 6 Auram
+
+Trapped Chest = 4 Tech 4 Vacuum 2 Auram
+
+Light Weighted Pressure Plate = 2 Greed 2 Tech
+
+Heavy Weighted Pressure Plate = 2 Metal 2 tech
+
+Comparator = 8 Tech 4 Auram
+
+Daylight Detector = 4 Tech 2 Auram
+
+Redstone Block = 12 Tech 8 Greed
+
+Quartz Ore = 6 Gem 3 Greed 3 Magic 2 Fire
+
+Hopper = 4 Vacuum 2 Tech
+
+Quartz Block = 6 Gem 3 Greed 3 Magic
+
+Activator Rail = 4 Tech 4 Auram 2 Human
+
+Dropper = 6 Tech 3 Vacuum 2 Energy
+
+Hardened Clay = 6 Fire 2 Earth
+
+Stained Glass Pane = 3 Gem 3 Auram
+
+Hay Block = 8 Harvest 6 Crop
+
+Carpet = 3 Cloud 3 Auram
+
+Coal Block = 12 Fire 6 Energy
+
+Packed Ice = 12 Ice
+
+Items
+-----
+All Pickaxes = 4 Tool 2 Human 2 Earth
+
+All Swords = 4 Tool 2 Human 2 Golem
+
+All Axes = 4 Tool 2 Human 2 Harvest
+
+All Shovels = 4 Tool 2 Human 2 Earth
+
+All Hoes = 4 Tool 2 Human 2 Harvest
+
+Flint and Steel = 2 Metal 2 Fire
+
+Apple = 2 Life 2 Crop
+
+Bow = 2 Auram 2 Tool
+
+Arrow = 1 Auram 1 Tool
+
+Coal = 2 Fire 1 Energy
+
+Diamond = 6 Gem 2 Greed
+
+Iron Ingot = 6 Metal
+
+Gold Ingot = 6 Metal 1 Greed
+
+Stick = 2 Harvest
+
+Bowl = 1 Life 1 Vacuum
+
+Mushroom Stew = 4 Life
+
+String = 2 Harvest
+
+Feather = 6 Cloud
+
+Gunpowder = 2 Fire 2 Energy
+
+Seeds = 2 Life 1 Auram
+
+Wheat = 3 Life 2 Harvest
+
+Bread = 4 Life
+
+All Leather Armour = 6 Harvest
+
+All Chain Armour = 6 Fire
+
+All Gold Armour = 8 Metal 4 Greed
+
+All Iron Armour = 12 Metal
+
+All Diamond Armour = 12 Gem 6 Greed
+
+Flint = 2 Earth 1 Tool
+
+Raw Porkchop = 2 Life 2 Harvest
+
+Cooked Porkchop = 2 Life 2 Harvest 2 Fire
+
+Painting = 3 Cloud 3 Human
+
+Golden Apple = 6 Life 3 Magic 3 Greed 3 Holy
+
+Sign = 2 Human 2 Auram
+
+Wooden Door = 4 Tech 2 Auram
+
+Bucket = 6 Metal 6 Vacuum
+
+Water Bucket = 6 Metal 6 Vacuum 3 Water
+
+Lava Bucket = 6 Metal 6 Vacuum 6 Fire 3 Light
+
+Minecart = 12 Metal 3 Vacuum 3 Tech
+
+Saddle = 4 Harvest 4 Tool
+
+Iron Door = 8 Metal 4 Tech 2 Auram
+
+Redstone = 4 Tech
+
+Snowball = 4 Ice
+
+Taking another break.
