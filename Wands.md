@@ -6,7 +6,7 @@ This page is Unfinished and needs more thought (Why not post some ideas?)
 
 Wands (Ideas):
 
-* Basic wand: Stores 50 Aura units, Tier 2 Auras, 
+* Basic wand: Stores 50 Aura units, Tier 1 & 2 Auras, 
 * Apprentice Wand: Stores 100au, Tier 1 , 2 & 3 Auras, 
 * Tinkerer's Wand: Stores 150au, Tier 1, 2 , 3 & 4 Auras, 
 * Mage Wand: Stores 250au, Tier 1, 2, 3, 4 & 5 Auras, 
