@@ -13,6 +13,6 @@ Wands (Ideas):
 * Master's Wand: 500au, Tier 1, 2, 3, 4, 5 & 6 Auras, 
 * Archmage Wand: 1000au, All Auras, 
 * Reaper's Scythe: 2500au, All Auras, 
-* Wand of Universal Essence: All Auras, 28 types (Made by killing 3 special bosses, getting trophies, build shrine, place trophies, sacrifice a lamb with a sacrificial blade, and some random number of MC days later, a supernova occurs over the shrine, and the WOUE drops from the sky.)
+* Wand of Universal Essence: All Auras, all types, 5000au (Made by killing 3 special bosses, getting trophies, build shrine, place trophies, sacrifice a lamb with a sacrificial blade, and some random number of MC days later, a supernova occurs over the shrine, and the WOUE drops from the sky.)
 
 Everything on this page isn't final.
