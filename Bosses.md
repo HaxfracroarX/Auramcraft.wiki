@@ -18,3 +18,5 @@ Shoots Lasers that damage you by 8 Hearts and shoots energy beams that pull you 
 
 Please add your own boss with it's own summoning mechanic and with 3 phases like it's been layed out! thanks
 -Hax :3
+
+Nothing's final.
