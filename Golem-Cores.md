@@ -4,4 +4,4 @@ Guard Core - Once activated, the Golem will find the wander around in a 30x30 ar
 
 Harvest Core - Once activated, the Golem will harvest all crops within a 9x9 of it's activation point, placing the contents into the nearest chest of the Golems activation point. It will also replant the seeds it gathers if possible.
 
-Everything on this page isn't final.
+Nothing's final.
