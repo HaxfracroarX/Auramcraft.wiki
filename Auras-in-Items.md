@@ -350,4 +350,4 @@ Snowball = 4 Ice
 
 Taking another break.
 
-Everything on this page isn't final.
+Nothing's final.
