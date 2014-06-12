@@ -58,4 +58,4 @@ Tool - Human + Harvest.
 
 Scare - Harvest + Greed.
 
-Everything on this page isn't final.
+Nothing's final.
