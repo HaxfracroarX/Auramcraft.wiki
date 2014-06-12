@@ -48,8 +48,12 @@ Master's Wand = 1 Wand Core + 250 Fire Aura, 250 Water Aura, 250 Earth Aura, 250
 
 Tier 7 Infusion
 ---------------
+Sacrificial Dagger = 1 Iron Sword + 350 Spirit Aura, 350 Death Aura, 350 Magic Aura, 350 Scare Aura.
+
 Archmage Wand = 1 Wand Core + 500 Fire Aura, 500 Water Aura, 500 Earth Aura, 250 Air Aura, 250 Auram Aura
 
 Reaper's Scythe = 1 Wand Core + 1000 Fire Aura, 1000 Water Aura, 1000 Earth Aura, 1000 Air Aura, 1000 Auram Aura
 
 Wand of Universal Essence = 1 Wand Core + 2500 Fire Aura, 2500 Water Aura, 2500 Earth Aura, 2500 Air Aura, 2500 Auram Aura
+
+Everything on this page isn't final.
