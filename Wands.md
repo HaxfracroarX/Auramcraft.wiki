@@ -15,3 +15,4 @@ Wands (Ideas):
 * Reaper's Scythe: 2500au, All Auras, 
 * Wand of Universal Essence: All Auras, 28 types (Made by killing 3 special bosses, getting trophies, build shrine, place trophies, sacrifice a lamb with a sacrificial blade, and some random number of MC days later, a supernova occurs over the shrine, and the WOUE drops from the sky.)
 
+Everything on this page isn't final.
