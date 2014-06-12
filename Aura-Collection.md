@@ -6,6 +6,6 @@ Wand-The most advanced form of Aura collection is through a Wand. Wands drain en
 
 See [Wands] (Wands)
 
-Everything on this page isn't final.
+Nothing's final.
 
 
