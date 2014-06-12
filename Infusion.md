@@ -23,3 +23,5 @@ Tier 1 Combination Altar [Filler] Combines Tier 1 & 2 Auras
 Tier 2 Combination Altar [Filler] Combines Tier 1, 2, 3 & 4 Auras
 
 Tier 3 Combination Altar [Filler] Combines Tier 1, 2, 3, 4, 5, 6 & 7 Auras
+
+Everything on this page isn't final.
