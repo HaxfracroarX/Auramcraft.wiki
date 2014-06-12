@@ -57,3 +57,5 @@ Golem - Human + Earth.
 Tool - Human + Harvest.
 
 Scare - Harvest + Greed.
+
+Everything on this page isn't final.
