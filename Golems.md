@@ -2,4 +2,4 @@ Golems are like little helpers that can do multiple things, such as chop wood, k
 
 See [Golem Cores] (Golem Cores)
 
-Everything on this page isn't final.
+Nothing's final.
