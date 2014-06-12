@@ -56,4 +56,4 @@ Reaper's Scythe = 1 Wand Core + 1000 Fire Aura, 1000 Water Aura, 1000 Earth Aura
 
 Wand of Universal Essence = 1 Wand Core + 2500 Fire Aura, 2500 Water Aura, 2500 Earth Aura, 2500 Air Aura, 2500 Auram Aura
 
-Everything on this page isn't final.
+Nothing's final.
