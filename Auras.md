@@ -20,4 +20,4 @@ There are two types of Auras - Base and Compound.
 A base Aura is a Tier one Aura. A compound Aura is an Aura that is made up of two different Auras.
 You cannot create compound Auras until you have reached a high level of [Infusion Crafting] (Infusion).
 
-Everything on this page isn't final.
+Nothing's final.
