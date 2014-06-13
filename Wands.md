@@ -12,7 +12,7 @@ You can create different Wand Caps, Cloth and Cores. Each adding a different aff
 
 Caps
 -----
-Iron = +0 Potency (25 Units of Aura)
+Iron = +1 Potency (50 Units of Aura)
 
 Gold = +2 Potency (100 Units of Aura)
 
