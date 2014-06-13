@@ -45,3 +45,5 @@ Infused Wand Core = 2 Infused Magic Ingot (Arranged in vanilla stick pattern) + 
 Infused Magic Cap = 1 Infused Magic Ingot + 1200 Auram Aura
 
 Infused Magic Cloth = 1 Magic Cloth + 1800 Fire Aura, 1800 Auram Aura
+
+Sacrificial Dagger = 1 Iron Sword + 3000 Scare Aura, 3000 Magic Aura, 3000 Spirit Aura
