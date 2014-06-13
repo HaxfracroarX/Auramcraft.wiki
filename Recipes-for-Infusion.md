@@ -40,26 +40,42 @@ Tier 4 Infusion
 ---------------
 Golem Base = 1 Hay Block + 25 Spirit Aura, 25 Life Aura, 25 Auram Aura
 
-Tinkerer's Wand = 1 Wand Core + 100 Fire Aura, 100 Water Aura, 100 Earth Aura, 100 Air Aura, 100 Auram Aura
+Diamond Wand Cap = 1 Diamond + 70 Auram Aura
+
+Infused Cloth = 1 Magic Cloth + 120 Fire Aura, 120 Magic Aura
+
+Mage Wand = 2 Diamond Wand Cap, 1 Stick, 1 Infused Cloth + 75 Fire Aura, 75 Water Aura, 75 Earth Aura, 75 Air Aura, 75 Auram Aura
 
 Tier 5 Infusion
 ---------------
 Knowledge Catalyst = 2 Paper + 85 Knowledge Aura, 85 Magic Aura
 
-Mage Wand = 1 Wand Core + 150 Fire Aura, 150 Water Aura, 150 Earth Aura, 150 Air Aura, 150 Auram Aura
+Emerald Wand Cap = 1 Emerald + 130 Auram Aura
+
+Aumwood Wand Core = 2 Aumwood Logs (Arranged in Vanilla stick pattern) + 150 Magic Aura
+
+Master's Wand = 2 Emerald Wand Cap, 1 Aumwood Wand Core + 150 Fire Aura, 150 Water Aura, 150 Earth Aura, 150 Air Aura, 150 Auram Aura
 
 Tier 6 Infusion
 ---------------
-Master's Wand = 1 Wand Core + 250 Fire Aura, 250 Water Aura, 250 Earth Aura, 250 Air Aura, 250 Auram Aura
+Magic Wand Cap = 1 Auram Ingot + 270 Auram Aura
+
+Archmage Wand = 2 Magic Wand Cap, 1 Aumwood Wand Core, 1 Magic Cloth + 250 Fire Aura, 250 Water Aura, 250 Earth Aura, 250 Air Aura, 250 Auram Aura
 
 Tier 7 Infusion
 ---------------
 Sacrificial Dagger = 1 Iron Sword + 350 Spirit Aura, 350 Death Aura, 350 Magic Aura, 350 Scare Aura.
 
-Archmage Wand = 1 Wand Core + 500 Fire Aura, 500 Water Aura, 500 Earth Aura, 250 Air Aura, 250 Auram Aura
+Gemstone Wand Cap = 1 Gemstone + 650 Auram Aura
 
-Reaper's Scythe = 1 Wand Core + 1000 Fire Aura, 1000 Water Aura, 1000 Earth Aura, 1000 Air Aura, 1000 Auram Aura
+Diamond Wand Core = 2 Diamond (Arranged in Vanilla stick pattern) + 300 Magic Aura
 
-Wand of Universal Essence = 1 Wand Core + 2500 Fire Aura, 2500 Water Aura, 2500 Earth Aura, 2500 Air Aura, 2500 Auram Aura
+Reaper's Sythe = 2 Gemstone Wand Cap, 1 Diamond Wand Core + 1250 Fire Aura, 1250 Water Aura, 1250 Earth Aura, 1250 Air Aura, 1250 Auram Aura
+
+Infused Magic Wand Cap = 1 Magic Wand Cap + 800 Magic Aura, 800 Auram Aura
+
+Infused Wand Core = 2 Gemstone (Arranged in Vanilla stick pattern) + 800 Magic Aura, 800 Auram Aura
+
+Wand of Universal Essence = 2 Infused Magic Wand Cap, 1 Infused Wand Core + 2500 Fire Aura, 2500 Water Aura, 2500 Earth Aura, 2500 Air Aura, 2500 Auram Aura
 
 Nothing's final.
