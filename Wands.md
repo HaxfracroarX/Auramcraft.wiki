@@ -6,13 +6,36 @@ This page is Unfinished and needs more thought (Why not post some ideas?)
 
 Wands (Ideas):
 
-* Basic wand: Stores 50 Aura units, Tier 1 & 2 Auras, 
-* Apprentice Wand: Stores 100au, Tier 1 , 2 & 3 Auras, 
-* Tinkerer's Wand: Stores 150au, Tier 1, 2 , 3 & 4 Auras, 
-* Mage Wand: Stores 250au, Tier 1, 2, 3, 4 & 5 Auras, 
-* Master's Wand: 500au, Tier 1, 2, 3, 4, 5 & 6 Auras, 
-* Archmage Wand: 1000au, All Auras, 
-* Reaper's Scythe: 2500au, All Auras, 
-* Wand of Universal Essence: All Auras, all types, 5000au (Made by killing 3 special bosses, getting trophies, build shrine, place trophies, sacrifice a lamb with a sacrificial blade, and some random number of MC days later, a supernova occurs over the shrine, and the WOUE drops from the sky.)
+New System :
 
-Nothing's final.
+You can create different Wand Caps, Cloth and Cores. Each adding a different affect to the wand. The different textures will overlay in such a way that Tinker's Construct tools do. Cores being the underlay and Caps being the Overlay along with Cloth.
+
+Caps
+-----
+Iron = +0 Potency (25 Units of Aura)
+
+Gold = +2 Potency (100 Units of Aura)
+
+Diamond = +5 Potency (400 Units of Aura)
+
+Emerald = +8 Potency (1250 Units of Aura)
+
+Magic = +12 Potency (2400 Units of Aura)
+
+Infused Magic = +15 Potency (3500 Units of Aura)
+
+Cores
+-----
+Stick = Tier 1 Storage
+
+Diamond = Tier 1, 2, 3 Storage
+
+Aumwood = Tier 1, 2, 3, 4, 5 Storage
+
+Infused = Tier 1, 2, 3, 4, 5, 6, 7 Storage
+
+Cloth
+-----
+Magic = +3 Speed
+
+Infused = +7 Speed
