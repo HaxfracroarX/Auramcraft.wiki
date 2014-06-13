@@ -39,3 +39,6 @@ Cloth
 Magic = +3 Speed
 
 Infused = +7 Speed
+
+As for the Sacrificial Dagger, the entire ritual will summon the final wand called the Wand of Mastery.
+This wand will not be able to be customized, but stores a staggering 15000 Units of all 28 Auras.
