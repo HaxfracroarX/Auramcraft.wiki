@@ -10,6 +10,10 @@ Air Shard = 1 Gemstone + 10 Air Aura
 
 Book of Auram = 1 Book + 15 Fire Aura, 15 Water Aura, 15 Earth Aura, 15 Air Aura, 15 Auram Aura
 
+Iron Wand Cap = 1 Iron Ingot + 10 Auram Aura
+
+Basic Wand = 2 Iron Wand Cap, 1 Stick + 5 Fire Aura, 5 Water Aura, 5 Earth Aura, 5 Air Aura, 5 Auram Aura
+
 Tier 2 Infusion
 ---------------
 Arcane Seal = 1 Gemstone Surrounded by 4 Bricks + 10 Auram Aura
@@ -22,13 +26,15 @@ Earth Seal = Arcane Seal + 20 Earth Aura, 15 Life Aura
 
 Air Seal = Arcane Seal + 20 Air Auras, 15 Life Aura
 
-Wand Core = 1 Stick + 15 Fire Aura, 15 Water Aura, 15 Earth Aura, 15 Air Aura, 15 Auram Aura
+Gold Wand Cap = 1 Gold Ingot + 20 Auram Aura
 
-Basic Wand = Wand Core + 25 Fire Aura, 25 Water Aura, 25 Earth Aura, 25 Air Aura, 25 Auram Aura
+Apprentice Wand = 2 Gold Wand Cap, 1 Stick + 15 Fire Aura, 15 Water Aura, 15 Earth Aura, 15 Air Aura, 15 Auram Aura
 
 Tier 3 Infusion
 ---------------
-Apprentice Wand = 1 Wand Core + 50 Fire Aura, 50 Water Aura, 50 Earth Aura, 50 Air Aura, 50 Auram Aura
+Magic Cloth = 1 Wool + 35 Water Aura, 35 Air Aura, 35 Auram Aura
+
+Tinkerer's Wand = 2 Gold Wand Cap, 1 Stick, 1 Magic Cloth + 30 Fire Aura, 30 Water Aura, 30 Earth Aura, 30 Air Aura, 30 Auram Aura
 
 Tier 4 Infusion
 ---------------
