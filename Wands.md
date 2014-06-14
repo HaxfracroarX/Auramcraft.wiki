@@ -14,15 +14,15 @@ Caps
 -----
 Iron = +1 Potency (50 Units of Aura)
 
-Gold = +2 Potency (100 Units of Aura)
+Gold = +4 Potency (100 Units of Aura)
 
-Diamond = +5 Potency (400 Units of Aura)
+Diamond = +16 Potency (400 Units of Aura)
 
-Emerald = +8 Potency (1250 Units of Aura)
+Emerald = +50 Potency (1250 Units of Aura)
 
-Magic = +12 Potency (2400 Units of Aura)
+Magic = +100 Potency (2400 Units of Aura)
 
-Infused Magic = +15 Potency (3500 Units of Aura)
+Infused Magic = +140 Potency (3500 Units of Aura)
 
 Cores
 -----
