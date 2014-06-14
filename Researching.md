@@ -12,7 +12,7 @@ Elemental Shards
 ----------------
 Right-Click a Gemstone Ore with an Aura Crystal
 
-Magica
+Magika
 ------
 Complete the 'Elemental Shards' achievement
 
@@ -46,4 +46,20 @@ Tier 3 Infusion
 ---------------
 Complete the 'Tier 2 Infusion' achievement
 
-Complete 
+Complete the 'Infusing Auras' achievement
+
+Arcane Seals
+------------
+Complete the 'Tier 3 Infusion' achievement
+
+Tier 4 Infusion
+---------------
+Complete the 'Tier 4 Infusion' achievement
+
+Auram Ingots
+------------
+Complete the 'Tier 4 Infusion' achievement
+
+Right click an Alchemical Cauldron (30 Magic Aura) with an Iron Ingot
+
+
