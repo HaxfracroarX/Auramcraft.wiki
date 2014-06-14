@@ -1,5 +1,9 @@
 To complete research you must complete achievements in the world.
 
+Aura Crystal
+------------
+Crafts in a Vanilla crafting table.
+
 Book of Aura
 ------------
 Right-Click a bookshelf with an Aura Crystal
@@ -19,3 +23,27 @@ Complete the 'Elemental Shards' achievement
 Alchemy
 -------
 Complete the 'Elemental Shards' achievement
+
+Tier 1 Infusion
+--------------
+Complete the 'Infusion Crafting' achievement
+
+Infusion Table
+--------------
+Complete the 'Infusion Crafting' achievement
+
+Tier 2 Infusion
+---------------
+Complete the 'Tier 1 Infusion' achievement
+
+Infusing Auras
+--------------
+Complete the 'Tier 2 Infusion' achievement
+
+Create an Infusion Altar *More on that later*
+
+Tier 3 Infusion
+---------------
+Complete the 'Tier 2 Infusion' achievement
+
+Complete 
