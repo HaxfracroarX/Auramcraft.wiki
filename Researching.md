@@ -2,7 +2,7 @@ To complete research you must complete achievements in the world.
 
 Aura Crystal
 ------------
-Crafts in a Vanilla crafting table.
+Complete the 'DIAMONDS!' achievement
 
 Book of Aura
 ------------
