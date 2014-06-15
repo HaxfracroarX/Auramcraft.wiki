@@ -1,4 +1,26 @@
-Filler Page (Why not post some ideas?)
+Magika can be used once you have obtained a Wand. There are 4 different types of Magika - Fire, Lightning, Earth and Ender.
+
+Basic Magika
+------------
+Fireball - summons a Fireball entity that propels towards the direction that the player has right-clicked.
+
+To use Fireball, you must have 10 Fire Aura stored in the Wand you use.
+
+Damage : 4 Hearts
+
+Special : Sets mobs on fire.
+
+Lightning - projects a entity that faces the direction that the player has right-clicked.
+
+To use Lighting, you must have 10 Weather Aura stored in the Wand you use.
+
+Damage : 2 Hearts
+
+Special : Instant Damage
+
+Earth - summons 9 blocks in front of the player to protect from damage. These blocks are unbreakable, but deteriorate after 10 seconds. These blocks only replace air blocks.
+
+To use Earth, you must have 5 Earth and 5 Golem Aura stored in the Wand you use.
 
 See [Arcane Seals] (Arcane Seals)
 
