@@ -22,6 +22,10 @@ Earth - summons 9 blocks in front of the player to protect from damage. These bl
 
 To use Earth, you must have 5 Earth and 5 Golem Aura stored in the Wand you use.
 
+Damage : 0
+
+Special : Guard
+
 See [Arcane Seals] (Arcane Seals)
 
 Nothing's final.
