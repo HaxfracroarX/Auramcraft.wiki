@@ -24,7 +24,17 @@ Magic, Beast and Spirit Aura.
 
 Health : 1000
 
-It's quarter to 7AM, Im going to bed :sleepy: 
+Phase 1 (1000)
+
+Fires Fireball and Lightning spells at the player whilst unable to move.
+
+Phase 2 (700)
+
+Fires Fireball and Lightning spells at the player whilst casting the blink spell, teleporting to a random location within a 15 blocks (Like a dragon Egg) every 10 seconds.
+
+Phase 3 (200)
+
+Fires Fireball and Lightning spells at the player whilst casting the blink spell, teleporting to a random location within a 15 blocks (Like a dragon Egg) every 10 seconds. Archangel can also launch you up into the air and cast Earth spells to protect itself.
 
 Please add your own boss with it's own summoning mechanic and with 3 phases like it's been layed out! thanks
 -Hax :3
