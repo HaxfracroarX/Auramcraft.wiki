@@ -7,6 +7,8 @@ Steps for the Aura Summoning ritual :
 
 3. The node becomes active and usable!
 
+Another idea is that the flower can be the node.
+
 Ritual
 ------
 to perform the ritual you must place glowstone on the horizontally (x and y) adjacent spaces.
