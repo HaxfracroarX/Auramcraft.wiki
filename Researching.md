@@ -4,10 +4,6 @@ Aura Crystal
 ------------
 Complete the 'DIAMONDS!' achievement
 
-Book of Aura
-------------
-Right-Click a bookshelf with an Aura Crystal
-
 Elemental Shards
 ----------------
 Right-Click a Gemstone Ore with an Aura Crystal
