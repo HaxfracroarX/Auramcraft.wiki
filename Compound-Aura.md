@@ -14,6 +14,8 @@ Metal - Earth + Auram.
 
 Cloud - Auram + Air.
 
+Silica - Earth + Fire
+
 Tier 3
 -----------------------------------------
 Spirit - Life + Death.
