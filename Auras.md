@@ -4,7 +4,7 @@ There are 28 different Auras divided into 7 Tiers.
 
 1. Fire, Water, Earth, Air and Auram.
 
-2. Ice, Light, Life, Death, Metal and Cloud.
+2. Ice, Light, Life, Death, Metal, Cloud and Silica.
 
 3. Spirit, Vacuum, Weather, Holy, Energy and Gem.
 
