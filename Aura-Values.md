@@ -1,5 +1,5 @@
 All Items have a certain Aura Value. This is useful for Transmuting Items into other Items.
-Formula for 3x3 Blocks of Iron, Gold, ect. value x 9 / 6 + 3
+Formula for 3x3 Blocks of Iron, Gold, ect. value x 9 ÷ 6 + 3
 LLOD (Long List Of Death)
 
 Blocks
