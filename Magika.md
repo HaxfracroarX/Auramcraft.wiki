@@ -26,6 +26,6 @@ Damage : 0
 
 Special : Guard
 
-See [Arcane Seals] (Arcane Seals)
+Blink - teleports the player to the location their crosshair is focused at.
 
 Nothing's final.
