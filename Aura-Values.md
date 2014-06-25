@@ -16,7 +16,7 @@ Planks = 4 Auram
 
 Sapling = 2 Auram 2 Life
 
-Sand = 2 Earth 1 Water
+Sand = 2 Silica 1 Water
 
 Gravel = 2 Earth 1 Metal
 
@@ -24,7 +24,7 @@ Gold Ore = 6 Greed 2 Earth 2 Metal
 
 Iron Ore = 6 Auram 2 Earth 2 Metal
 
-Coal Ore = 6 Energy 2 Earth 2 Fire
+Coal Ore = 3 Silica 3 Energy 2 Earth 2 Fire
 
 Log = 4 Auram
 
@@ -38,7 +38,7 @@ Lapis Block = 12 Magic 6 Earth 6 Holy
 
 Dispenser = 6 Earth 4 Tool 2 Tech
 
-Sandstone = 4 Earth 2 Water
+Sandstone = 4 Silica 2 Earth 2 Water
 
 Noteblock = 6 Life 2 Tech
 
@@ -72,7 +72,7 @@ Iron Block = 12 Auram 6 Metal
 
 Stone Slab = 2 Earth
 
-Brick Block = 4 Fire 4 Water 2 Earth
+Brick Block = 4 Fire 4 Water 1 Silica
 
 TNT = 8 Fire 6 Earth
 
@@ -82,7 +82,7 @@ Mossy Cobblestone = 2 Earth 2 Scare
 
 Obsidian = 4 Earth 4 Vacuum 2 Magic
 
-Torch = 2 light
+Torch = 2 light 1 Silica
 
 Oak Stairs = 2 Auram
 
@@ -118,7 +118,7 @@ Snow Block = 6 Ice
 
 Cactus = 2 Death 2 Vacuum
 
-Clay = 2 Water 1 Earth
+Clay = 2 Water 1 Silica
 
 Jukebox = 6 Gem 6 Life 2 Auram
 
@@ -216,9 +216,9 @@ Daylight Detector = 6 Tech 3 Life 3 Light
 
 Redstone Block = 14 Tech
 
-Quartz Ore = 2 Fire 2 Gem 2 Magic
+Quartz Ore = 2 Fire 2 Gem 2 Magic 1 Silica
 
-Quartz Block = 6 Magic
+Quartz Block = 6 Magic 1 Silica
 
 Quartz Stairs = 2 Auram
 
@@ -226,7 +226,7 @@ Activator Rail = 16 Metal 6 Tech
 
 Dropper = 6 Earth 2 Tech
 
-Hardened Clay = 4 Earth 2 Fire 2 Water
+Hardened Clay = 4 Earth 2 Fire 1 Silica
 
 Acacia Stairs = 2 Auram
 
@@ -236,7 +236,7 @@ Hay Block = 12 Crop 6 Harvest
 
 Carpet = 6 Cloud
 
-Coal Block = 12 Energy 6 Fire
+Coal Block = 6 Silica 6 Energy 3 Fire
 
 Packed Ice = 14 Ice
 
