@@ -34,4 +34,14 @@ Damage : 0
 
 Special : Teleport
 
+Advanced Magika
+---------------
+Flight - Allows the player to fly freely through the air as if in creative mode. to activate the flight, simply right-click with the Wand you use. This will also break all fall damage.
+
+To use Flight, you must have 10 Cloud Aura stored in the Wand you use.
+
+Damage : 0
+
+Special : Flight
+
 Nothing's final.
