@@ -26,6 +26,12 @@ Damage : 0
 
 Special : Guard
 
-Blink - teleports the player to the location their crosshair is focused at.
+Blink - teleports the player to the location their crosshair is focused at. If there is no block at the location of your crosshair, the teleport will fail.
+
+To use Blink, you must have 5 Vacuum and 5 Magic Aura stored in the Wand you use.
+
+Damage : 0
+
+Special : Teleport
 
 Nothing's final.
