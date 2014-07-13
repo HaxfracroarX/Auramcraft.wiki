@@ -1,44 +1,17 @@
-The most advanced form of Aura collection, they also have alot of uses in [Magika] (Magika).
+NEW WAND SYSTEM : 13/07/14
 
-You will need to research Mystical Chants to use the Wand to it's full potential.
+Each tier of wands can store a certain capacity of each aura, extending the players internal buffer of Aura.
 
-This page is Unfinished and needs more thought (Why not post some ideas?)
+Tier 1 Wand : Iron Caps / Stick
 
-Wands (Ideas):
+Tier 2 Wand : Golden Caps / Stick
 
-New System :
+Tier 3 Wand : Diamond Caps / Diamond Core
 
-You can create different Wand Caps, Cloth and Cores. Each adding a different affect to the wand. The different textures will overlay in such a way that Tinker's Construct tools do. Cores being the underlay and Caps being the Overlay along with Cloth.
+Tier 4 Wand : Diamond Caps / Diamond Core / Magic Cloth
 
-Caps
------
-Iron = +1 Potency (50 Units of Aura)
+Tier 5 Wand : Magic Caps / Aumwood Core / Magic Cloth
 
-Gold = +4 Potency (100 Units of Aura)
+Tier 6 Wand : Infused Magic Caps / Infused Core / Infused Magic Cloth
 
-Diamond = +16 Potency (400 Units of Aura)
-
-Emerald = +50 Potency (1250 Units of Aura)
-
-Magic = +100 Potency (2400 Units of Aura)
-
-Infused Magic = +140 Potency (3500 Units of Aura)
-
-Cores
------
-Stick = Tier 1 Storage
-
-Diamond = Tier 1, 2, 3 Storage
-
-Aumwood = Tier 1, 2, 3, 4, 5 Storage
-
-Infused = Tier 1, 2, 3, 4, 5, 6, 7 Storage
-
-Cloth
------
-Magic = +3 Speed
-
-Infused = +7 Speed
-
-As for the Sacrificial Dagger, the entire ritual will summon the final wand called the Wand of Mastery.
-This wand will not be able to be customized, but stores a staggering 15000 Units of all 29 Auras.
+Tier 7 Wand : Wand of Universal Essence (Wand of Mastery)
