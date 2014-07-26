@@ -8,13 +8,11 @@ Earth Shard = 1 Gemstone + 10 Earth Aura
 
 Air Shard = 1 Gemstone + 10 Air Aura
 
-Book of Auram = 1 Book + 15 Fire Aura, 15 Water Aura, 15 Earth Aura, 15 Air Aura, 15 Auram Aura
-
 Iron Wand Cap = 1 Iron Ingot + 12 Auram Aura
 
 Tier 2 Infusion
 ---------------
-
+Why don't you add some?
 
 Tier 3 Infusion
 ---------------
