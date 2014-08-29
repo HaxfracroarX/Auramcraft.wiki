@@ -1,0 +1,3 @@
+Charm of Allseeing
+
+The Charm of Allseeing is an Item that allows the player to view their internal storage of Aura. It is made by first creating an Allseeing Stone. This is done by infusing a Stone Block with 50 Water and 25 Auram Aura. To then create the Charm of Allseeing, place an Allseeing Stone in the middle of the Infusion Table with gold ingots surrounding it (8 Gold Ingots) and infusing it with 75 Fire, Water and 100 Auram Aura.
