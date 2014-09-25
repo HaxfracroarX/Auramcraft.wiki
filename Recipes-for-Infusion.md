@@ -22,7 +22,7 @@ Gold Wand Cap = 1 Gold Ingot + 25 Auram Aura
 
 Tier 4 Infusion
 ---------------
-Diamond Wand Cap = 2 Diamond (Arranged in vanilla stick pattern) + 100 Auram Aura
+Diamond Wand Cap = 1 Diamond + 100 Auram Aura
 
 Magic Cloth = 1 Wool + 325 Magic Aura
 
@@ -30,11 +30,11 @@ Tier 5 Infusion
 ---------------
 Aumwood Wand Core = 2 Aumwood Log (Arranged in vanilla stick pattern) + 400 Auram Aura
 
-Emerald Wand Cap = 2 Emerald (Arranged in vanilla stick pattern) + 200 Auram Aura
+Emerald Wand Cap = 1 Emerald + 200 Auram Aura
 
 Tier 6 Infusion
 ---------------
-Magic Wand Cap = 2 Auram Ingot (Arranged in vanilla stick pattern) + 625 Auram Aura
+Magic Wand Cap = 1 Auram Ingot + 625 Auram Aura
 
 Tier 7 Infusion
 ---------------
