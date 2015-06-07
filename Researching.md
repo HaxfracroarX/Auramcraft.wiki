@@ -2,7 +2,7 @@ To complete research you must complete achievements in the world.
 
 Aura Crystal
 ------------
-Complete the 'DIAMONDS!' achievement and craft the Aura Crystal
+Craft the Aura Crystal
 
 Elemental Shards
 ----------------
