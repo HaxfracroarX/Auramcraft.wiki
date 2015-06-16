@@ -1,4 +1,4 @@
-The most advanced form of Aura collection, they also have a lot of uses in [Magika] (Magika).
+The most advanced form of Aura collection, they also have a lot of uses in [Magika] (Magika). Wands recharge 1 of each Aura every 5 sec.
 
 This page is Unfinished and needs more thought (Why not post some ideas?)
 
