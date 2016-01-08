@@ -13,29 +13,29 @@ Skill      = Amount of upgrade slots
 ## Tier 1:
 ### Straw Golem (Melee, Transport)
 #
- -Size       : 1
+-Size       : 1
 #
- -Durability : 1
+-Durability : 1 *4.5 hearts*
 #
- -Speed      : 2
+-Speed      : 2
 #
- -Skill      : 1
+-Skill      : 1
 #
 ### Ceramic Golem (Melee, Transport)
 #
 -Size       : 1
 #
--Durability : 2
+-Durability : 2 *8 hearts*
 #
 -Speed      : 1
 #
- -Skill      : 2
+-Skill      : 2
 #
 ### Glass Golem (Ranged, Utility)
 #
 -Size       : 2
 #
--Durability : 1
+-Durability : 1 *4.5 hearts*
 #
 -Speed      : 3
 #
@@ -46,17 +46,17 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 2
 #
- -Durability : 2
+-Durability : 2 *8 hearts*
 #
- -Speed      : 1
+-Speed      : 1
 #
- -Skill      : 3
+-Skill      : 3
 #
 ### Brick Golem (Melee, Utility)
 #
 -Size       : 2
 #
--Durability : 3
+-Durability : 3 *13.5 hearts*
 #
 -Speed      : 1
 #
@@ -66,7 +66,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 4
+-Durability : 4 *18 hearts*
 #
 -Speed      : 2
 #
@@ -77,7 +77,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 2
+-Durability : 2 *8 hearts*
 #
 -Speed      : 5
 #
@@ -87,7 +87,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 6
+-Durability : 6 *27 hearts*
 #
 -Speed      : 2
 #
@@ -97,7 +97,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 4
+-Durability : 4 *18 hearts*
 #
 -Speed      : 3
 #
