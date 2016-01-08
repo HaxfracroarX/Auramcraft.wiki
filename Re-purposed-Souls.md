@@ -20,16 +20,16 @@ Speed (Move Speed) +1 per soul --Air
 #
 Haste (Attack Speed) +1 per soul --Fire
 #
-Power (Attack Power) +1 per soul
+Power (Attack Power) +1 per soul --Energy
 #
-Strength (Items Carried) +1 per soul, (Item stacks) +2 per *See [Golem UI]*
+Strength (Items Carried) +1 per soul, (Item stacks) +2 per *See [Golem UI]* --Earth
 #
-Sight (Search Radius) +1 block per soul
+Sight (Search Radius) +1 block per soul --Light
 #
-Reach (Interaction Radius) + 1 block per soul
+Reach (Interaction Radius) + 1 block per soul --Vacuum
 #
-Health (+Max Health) +2 per soul
+Health (+Max Health) +2 per soul --Life
 #
-Regeneration (Health regeneration) +0.5 per soul
+Regeneration (Health regeneration) +0.5 per soul --Holy
 #
-Processing (Decreased operations timer (time between operations)) -0.2 seconds per soul (*Don't know if this is possible*)
+Processing (Decreased operations timer (time between operations)) -0.2 seconds per soul (*Don't know if this is possible*) --Tech
