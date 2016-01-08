@@ -32,49 +32,77 @@ Skill      = Amount of upgrade slots
  -Skill      : 2
 #
 ### Glass Golem (Ranged, Utility)
- -Size       : 2
- -Durability : 1
- -Speed      : 3
- -Skill      : 2
-
+#
+-Size       : 2
+ #
+-Durability : 1
+ #
+-Speed      : 3
+ #
+-Skill      : 2
+#
 ## Tier 2:
 ### Wood Golem (Melee, Utility)
- -Size       : 2
+ #
+-Size       : 2
+#
  -Durability : 2
+#
  -Speed      : 1
+#
  -Skill      : 3
-
+#
 ### Brick Golem (Melee, Utility)
- -Size       : 2
- -Durability : 3
- -Speed      : 1
- -Skill      : 2
-
+ #
+-Size       : 2
+ #
+-Durability : 3
+ #
+-Speed      : 1
+ #
+-Skill      : 2
+#
 ### Iron Golem (Melee, Utility)
- -Size       : 3
- -Durability : 4
- -Speed      : 2
- -Skill      : 1
-
+ #
+-Size       : 3
+ #
+-Durability : 4
+ #
+-Speed      : 2
+ #
+-Skill      : 1
+#
 ## Tier 3:
 ### Fire Golem (Ranged, Specialized)
- -Size       : 3
- -Durability : 2
- -Speed      : 5
- -Skill      : 4
-
+ #
+-Size       : 3
+#
+-Durability : 2
+ #
+-Speed      : 5
+ #
+-Skill      : 4
+#
 ### Earth Golem (Melee, Specialized)
- -Size       : 3
- -Durability : 6
- -Speed      : 2
- -Skill      : 3
+ 
+-Size       : 3
+ 
+-Durability : 6
+ 
+-Speed      : 2
+ 
+-Skill      : 3
 
 ### Enchanted Golem (Ranged, Utility)
- -Size       : 3
- -Durability : 4
- -Speed      : 3
- -Skill      : 6
-
+ #
+-Size       : 3
+#
+-Durability : 4
+ #
+-Speed      : 3
+ #
+-Skill      : 6
+#
 See [Re-purposed Souls] (Re-purposed Souls)
 
 Nothing's final.
