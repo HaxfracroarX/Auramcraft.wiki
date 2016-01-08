@@ -15,7 +15,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 1
 #
--Durability : 1 *4.5 hearts*
+-Durability : 1 (*4.5 hearts*)
 #
 -Speed      : 2
 #
@@ -25,7 +25,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 1
 #
--Durability : 2 *8 hearts*
+-Durability : 2 (*8 hearts*)
 #
 -Speed      : 1
 #
@@ -35,7 +35,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 2
 #
--Durability : 1 *4.5 hearts*
+-Durability : 1 (*4.5 hearts*)
 #
 -Speed      : 3
 #
@@ -46,7 +46,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 2
 #
--Durability : 2 *8 hearts*
+-Durability : 2 (*8 hearts*)
 #
 -Speed      : 1
 #
@@ -56,7 +56,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 2
 #
--Durability : 3 *13.5 hearts*
+-Durability : 3 (*13.5 hearts*)
 #
 -Speed      : 1
 #
@@ -66,7 +66,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 4 *18 hearts*
+-Durability : 4 (*18 hearts*)
 #
 -Speed      : 2
 #
@@ -77,7 +77,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 2 *8 hearts*
+-Durability : 2 (*8 hearts*)
 #
 -Speed      : 5
 #
@@ -87,7 +87,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 6 *27 hearts*
+-Durability : 6 (*27 hearts*)
 #
 -Speed      : 2
 #
@@ -97,7 +97,7 @@ Skill      = Amount of upgrade slots
 #
 -Size       : 3
 #
--Durability : 4 *18 hearts*
+-Durability : 4 (*18 hearts*)
 #
 -Speed      : 3
 #
