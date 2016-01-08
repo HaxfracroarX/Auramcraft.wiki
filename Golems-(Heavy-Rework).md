@@ -2,11 +2,11 @@ Golems are autonomous beings that the player may summon. There are 9 types, with
 
 Stats:
 
-Size       = Blocks tall
-Durability = Health (Durability x 3 + (Durability x 3) x 0.5) *So Brick Golem's health = 13.5 hearts*
-Speed      = Blocks per second + Damage in hearts
-Skill      = Amount of upgrade slots
-
+Size       = Blocks tall#
+Durability = Health (Durability x 3 + (Durability x 3) x 0.5) *So Brick Golem's health = 13.5 hearts*#
+Speed      = Blocks per second + Damage in hearts#
+Skill      = Amount of upgrade slots#
+#
 ## Tier 1:
 ### Straw Golem (Melee, Transport)
  -Size       : 1
